@@ -52,3 +52,10 @@ export function majNote(liste, id, note) {
     etudiant.id === id ? { ...etudiant, note } : etudiant,
   );
 }
+
+export function recherche_Etudiant(liste, element) {
+  return liste.filter(
+    ({ nom, prenom, filiere }) =>
+      element == prenom || element == nom || element == filiere,
+  );
+}

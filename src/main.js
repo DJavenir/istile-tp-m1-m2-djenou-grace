@@ -5,6 +5,7 @@ import {
   nomsFormates,
   effectifParFiliere,
   moyenneParFiliere,
+  recherche_Etudiant,
   classementParNote,
   majNote,
 } from "./etudiants.js";
@@ -49,3 +50,13 @@ console.log("Ancien objet :", ancien);
 console.log("Nouvel objet :", nouveau);
 console.log("Objets différents (ancien !== nouveau) :", ancien !== nouveau);
 console.log("Ancienne note inchangée :", ancien.note === noteAvant);
+
+// recherche_Etudiant
+const filiere = recherche_Etudiant(etudiants, "Réseaux");
+const p_nom = recherche_Etudiant(etudiants, "Christelle");
+const nom = recherche_Etudiant(etudiants, "Essomba");
+
+//affichage
+console.log("recherche par filiere:", filiere);
+console.log("recherche par prenom:", p_nom);
+console.log("recherche par nom:", nom);
